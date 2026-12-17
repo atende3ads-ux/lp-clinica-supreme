@@ -1,0 +1,739 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clínica Supreme · Dermatologia, nutrologia e tecnologias em Goiânia</title>
+<meta name="description" content="A Supreme reúne diferentes áreas de atendimento em uma mesma estrutura no Setor Bueno, em Goiânia.">
+<!-- Prévia para aprovação da clínica; domínio definitivo pendente -->
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#15120F">
+<link rel="icon" type="image/png" href="images/brand/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="images/socios-supreme.webp">
+<style>
+/* ============================================================
+   TOKENS: identidade Supreme (PDF institucional + LP Full Body)
+   Dourado oficial do logo: #A77F1F. Para texto sobre claro usa-se
+   a variação escurecida (--ouro-txt), que passa contraste AA.
+   ============================================================ */
+:root{
+  --papel:#F8F5F0;
+  --papel-2:#F1ECE3;
+  --branco:#FFFFFF;
+  --tinta:#17130F;
+  --tinta-2:#5C5348;
+  --tinta-3:#8A8076;
+  --ouro:#A77F1F;
+  --ouro-txt:#7A5C16;
+  --ouro-luz:#E3CFA0;
+  --ouro-claro:#C9A96A;
+  --breu:#15120F;
+  --breu-2:#201B16;
+  --claro:#F6F3EE;
+  --claro-2:#C9BFB2;
+  --linha:#E3DBCF;
+  --linha-escura:rgba(246,243,238,.14);
+  --grad-cta:linear-gradient(135deg,#7E5F1C 0%,#B08D45 52%,#8A6A22 100%);
+  --erro:#A3341F;
+  --serif:"Playfair Display",Georgia,"Times New Roman",serif;
+  --sans:"Poppins",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --raio:14px;
+  --raio-g:22px;
+  --max:1200px;
+  --gut:clamp(20px,4vw,40px);
+  --sec:clamp(56px,7vw,96px);
+  --header:72px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header) + 12px);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--papel);color:var(--tinta);font-family:var(--sans);font-weight:300;font-size:15px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--ouro-claro);outline-offset:3px;border-radius:6px}
+[hidden]{display:none!important}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gut)}
+section{position:relative}
+
+/* ---------- tipografia ---------- */
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:11px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--ouro-txt);margin:0 0 14px}
+.dark .kicker{color:var(--ouro-luz)}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.14;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(28px,2.9vw,40px);line-height:1.18}
+h2{font-size:clamp(24px,2.4vw,34px);line-height:1.2}
+h3{font-size:clamp(17px,1.4vw,19px);line-height:1.3}
+h1 em,h2 em{font-style:italic;color:var(--ouro-txt)}
+.dark h1 em,.dark h2 em{color:var(--ouro-luz)}
+p{margin:0 0 1em}
+.lead{font-size:15.5px;color:var(--tinta-2)}
+.dark{background:var(--breu);color:var(--claro)}
+.dark .lead{color:var(--claro-2)}
+
+/* ---------- botões ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:11px 24px;border-radius:999px;border:0;font-family:var(--sans);font-size:14px;font-weight:500;letter-spacing:.02em;text-decoration:none;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background .2s ease;text-align:center}
+.btn-ouro{background:var(--grad-cta);color:#FFF9EC;box-shadow:0 10px 26px -12px rgba(126,95,28,.75)}
+.btn-ouro:hover{transform:translateY(-2px);box-shadow:0 16px 30px -12px rgba(126,95,28,.85)}
+.btn-ouro .seta{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:rgba(255,255,255,.18)}
+.btn-linha{background:transparent;color:var(--tinta);box-shadow:inset 0 0 0 1px var(--tinta)}
+.btn-linha:hover{background:var(--tinta);color:var(--papel)}
+.dark .btn-linha{color:var(--claro);box-shadow:inset 0 0 0 1px rgba(246,243,238,.5)}
+.dark .btn-linha:hover{background:var(--claro);color:var(--breu)}
+.btn svg{width:14px;height:14px}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.cta-center{display:flex;justify-content:center;margin-top:clamp(32px,4vw,44px)}
+
+/* ---------- header ---------- */
+.topo{position:fixed;inset:0 0 auto 0;z-index:50;height:var(--header);background:rgba(21,18,15,.86);backdrop-filter:saturate(140%) blur(12px);-webkit-backdrop-filter:saturate(140%) blur(12px);border-bottom:1px solid var(--linha-escura);color:var(--claro)}
+.topo .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.topo .logo img{height:40px;width:auto}
+.topo nav ul{display:flex;gap:clamp(16px,2.2vw,30px);list-style:none;margin:0;padding:0}
+.topo nav a{white-space:nowrap;font-size:13.5px;font-weight:400;text-decoration:none;color:var(--claro-2);letter-spacing:.02em;transition:color .2s}
+.topo nav a:hover{color:var(--ouro-luz)}
+.topo .btn{min-height:42px;padding:10px 20px;font-size:13.5px}
+
+/* ---------- hero ---------- */
+.hero{padding:calc(var(--header) + clamp(36px,5vw,64px)) 0 clamp(48px,6vw,80px);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(55% 65% at 85% 30%,rgba(167,127,31,.12),transparent 70%);pointer-events:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(36px,5vw,72px);align-items:center}
+.hero .marca{display:flex;align-items:center;gap:12px;margin-bottom:20px}
+.hero .marca img{width:20px;height:auto}
+.hero .marca span{font-size:11px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--ouro-luz)}
+.hero h1{margin-bottom:20px;max-width:22ch}
+.hero .lead{max-width:52ch}
+.hero .apoio{font-size:15.5px;font-weight:400;color:var(--claro);margin:0 0 30px;max-width:52ch}
+.hero .local{display:flex;align-items:center;gap:10px;font-size:13.5px;color:var(--claro-2)}
+.hero .local svg{width:16px;height:16px;color:var(--ouro-luz);flex:none}
+.areas{position:relative;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 0;margin-top:clamp(40px,5vw,64px);padding-top:28px;border-top:1px solid var(--linha-escura)}
+.areas a{display:inline-flex;align-items:center;gap:10px;padding:6px clamp(16px,2.4vw,32px);font-size:14px;text-decoration:none;color:var(--claro);transition:color .2s}
+.areas a+a{border-left:1px solid var(--linha-escura)}
+.areas a:hover{color:var(--ouro-luz)}
+.areas svg{width:22px;height:22px;flex:none;color:var(--ouro-luz)}
+.hero-foto{position:relative;justify-self:end;width:min(100%,400px);margin:0}
+.hero-foto .moldura{position:relative;border-radius:50% 50% var(--raio-g) var(--raio-g) / 22% 22% var(--raio-g) var(--raio-g);overflow:hidden;aspect-ratio:9/13;background:var(--breu-2)}
+.hero-foto .moldura img{width:100%;height:100%;object-fit:cover;object-position:50% 0%}
+
+.hero-foto figcaption{position:absolute;left:-28px;bottom:36px;background:var(--papel);color:var(--tinta);border-radius:var(--raio);padding:14px 18px;box-shadow:0 20px 40px -18px rgba(0,0,0,.6);font-size:13px;line-height:1.45;max-width:250px}
+.hero-foto figcaption strong{display:block;font-family:var(--serif);font-weight:500;font-size:15px}
+.hero-foto figcaption span{color:var(--tinta-2)}
+
+/* ---------- cabeçalho de seção ---------- */
+.sec{padding:var(--sec) 0}
+.sec-head{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,5vw,72px);align-items:end;margin-bottom:clamp(32px,4vw,48px)}
+.sec-head .lead{margin:0}
+
+/* ---------- 02 dermatologia ---------- */
+.derm{background:var(--papel)}
+.trat-car .trilho{gap:14px;border-radius:0}
+.trat{position:relative;flex:0 0 clamp(220px,21vw,270px);aspect-ratio:3/4.2;border-radius:var(--raio-g);overflow:hidden;scroll-snap-align:start;background:var(--breu);color:#fff;cursor:pointer;outline:none}
+.trat img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.trat::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(21,18,15,0) 45%,rgba(21,18,15,.82) 100%);transition:background .35s ease}
+.trat-txt{position:absolute;left:0;right:0;bottom:0;z-index:1;padding:20px 20px 22px}
+.trat h3{font-size:18px;line-height:1.25;color:#fff;padding-right:28px}
+.trat-desc{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s ease}
+.trat-desc > *{overflow:hidden}
+.trat-desc p{margin:0;font-size:13px;line-height:1.55;color:rgba(255,255,255,.86)}
+.trat-desc p:first-child{padding-top:10px}
+.trat-desc p+p{margin-top:6px}
+.trat-mais{position:absolute;right:16px;bottom:22px;z-index:1;width:24px;height:24px;border-radius:50%;border:1px solid rgba(255,255,255,.6);display:grid;place-items:center;font-size:15px;line-height:1;transition:transform .3s}
+.trat:hover::after,.trat:focus-visible::after,.trat.aberto::after{background:linear-gradient(180deg,rgba(21,18,15,.25) 0%,rgba(21,18,15,.9) 100%)}
+.trat:hover img,.trat.aberto img{transform:scale(1.04)}
+.trat:hover .trat-desc,.trat:focus-visible .trat-desc,.trat.aberto .trat-desc{grid-template-rows:1fr}
+.trat:hover .trat-mais,.trat:focus-visible .trat-mais,.trat.aberto .trat-mais{transform:rotate(45deg)}
+.trat:focus-visible{box-shadow:0 0 0 2px var(--papel),0 0 0 4px var(--ouro)}
+
+/* ---------- 03 tecnologias ---------- */
+.tec{overflow:hidden}
+.tec-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(36px,5vw,72px);align-items:stretch}
+.tec-grupos{margin-top:28px;border-top:1px solid var(--linha-escura)}
+.grupo{display:grid;grid-template-columns:120px 1fr;gap:20px;padding:20px 0;border-bottom:1px solid var(--linha-escura)}
+.grupo h3{font-size:17px;color:var(--ouro-luz);font-style:italic}
+.grupo p{margin:0;font-size:14.5px;color:var(--claro-2);line-height:1.8}
+.grupo ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.grupo li{font-size:14px;padding:7px 14px;border-radius:999px;background:rgba(246,243,238,.06);border:1px solid rgba(246,243,238,.12);white-space:nowrap}
+.grupo li .sep{display:none}
+.tec .cta-row{margin-top:32px}
+.tec-foto{margin:0;border-radius:var(--raio-g);overflow:hidden;background:var(--breu-2);min-height:420px}
+.tec-foto img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+
+/* ---------- 04 nutrologia ---------- */
+.nutri{background:var(--papel-2)}
+.nutri-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:clamp(36px,5vw,80px);align-items:center}
+.nutri-foto{position:relative;border-radius:var(--raio-g);overflow:hidden;aspect-ratio:4/5;background:var(--papel)}
+.nutri-foto img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.nutri-foto figcaption{position:absolute;left:16px;right:16px;bottom:16px;background:rgba(21,18,15,.78);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);color:var(--claro);border-radius:var(--raio);padding:12px 16px;font-size:13px}
+.nutri-foto figcaption strong{font-family:var(--serif);font-weight:500;font-size:15px}
+.nutri h2{margin-bottom:16px}
+.acordeao{margin:22px 0 30px;border-top:1px solid var(--linha)}
+.acordeao details{border-bottom:1px solid var(--linha)}
+.acordeao summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:15px 0;font-family:var(--serif);font-size:17px;color:var(--tinta)}
+.acordeao summary::-webkit-details-marker{display:none}
+.acordeao summary::after{content:"+";flex:none;width:24px;height:24px;border-radius:50%;border:1px solid var(--linha);display:grid;place-items:center;font-family:var(--sans);font-size:15px;color:var(--ouro-txt);transition:transform .3s}
+.acordeao details[open] summary::after{transform:rotate(45deg)}
+.acordeao p{margin:0 0 16px;font-size:14px;color:var(--tinta-2);max-width:56ch}
+
+/* ---------- 05 procedimentos + supreme day ---------- */
+.proc{background:var(--papel)}
+.proc .sec-head{grid-template-columns:1fr;max-width:820px;margin-left:auto;margin-right:auto;text-align:center}
+.proc .sec-head .kicker{justify-content:center}
+.proc-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2.4vw,28px)}
+.painel{border-radius:var(--raio-g);overflow:hidden;display:flex;flex-direction:column}
+.painel .foto{aspect-ratio:16/9;overflow:hidden}
+.painel .foto img{width:100%;height:100%;object-fit:cover}
+.painel .corpo{padding:clamp(22px,2.4vw,32px);display:flex;flex-direction:column;flex:1}
+.painel h3{font-size:21px;margin-bottom:14px}
+.painel .nota{font-size:13.5px;margin:16px 0 0}
+.painel .btn{margin-top:auto;align-self:flex-start}
+.painel-cir{background:var(--branco);border:1px solid var(--linha)}
+.painel-cir .foto img{object-position:50% 35%}
+.painel-cir .nota{color:var(--tinta-2)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.chips li{font-size:13.5px;padding:6px 14px;border-radius:999px;background:var(--papel-2);border:1px solid var(--linha)}
+.painel-care{background:var(--breu);color:var(--claro)}
+.painel-care .foto img{object-position:50% 40%}
+.painel-care h3{font-style:italic;color:var(--ouro-luz)}
+.painel-care p{color:var(--claro-2)}
+.painel-care p:first-of-type{color:var(--claro);font-size:15px}
+
+/* ---------- contato direto ---------- */
+.contato-direto h3{font-family:var(--serif);font-size:clamp(28px,3vw,40px);font-weight:400;margin:0 0 14px}
+.contato-direto p{max-width:46ch}
+.contato-direto .btn{margin:8px 0 20px}
+.contato-direto a:not(.btn){color:var(--ouro-txt)}
+
+/* ---------- resultados: imagens completas, sem recorte ou faixas vazias ---------- */
+.resultados{background:var(--papel-2)}
+.resultados .sec-head{max-width:900px}
+.resultados-grid{columns:3;column-gap:clamp(14px,2vw,24px)}
+.resultado{display:inline-block;width:100%;margin:0 0 clamp(14px,2vw,24px);background:var(--branco);border:1px solid var(--linha);border-radius:var(--raio-g);overflow:hidden;break-inside:avoid}
+.resultado img{display:block;width:100%;height:auto}
+.resultado figcaption{padding:14px 18px;color:var(--tinta-2);font-size:13px}
+.resultados-nota{max-width:90ch;margin:24px 0 0;color:var(--tinta-2);font-size:13px}
+
+/* ---------- 06 médicos e estrutura ---------- */
+.medicos{background:var(--branco)}
+.docs{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2.4vw,28px)}
+.doc{display:grid;grid-template-columns:.9fr 1.1fr;background:var(--papel);border:1px solid var(--linha);border-radius:var(--raio-g);overflow:hidden}
+.doc .foto{background:var(--papel-2);min-height:320px}
+.doc .foto img{width:100%;height:100%;object-fit:cover;object-position:50% 15%}
+.doc .info{padding:clamp(24px,2.6vw,34px);display:flex;flex-direction:column}
+.doc .area{display:inline-block;align-self:flex-start;font-size:10.5px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--ouro-txt);border:1px solid rgba(122,92,22,.35);border-radius:999px;padding:5px 12px;margin-bottom:18px}
+.doc h3{font-size:20px;margin-bottom:8px}
+.doc p{color:var(--tinta-2);font-size:14px}
+.pendencia{margin-top:auto;font-size:12px;line-height:1.5;color:#8A3B12;background:#FBEFE6;border:1px dashed #D9A07A;border-radius:10px;padding:10px 12px}
+.pendencia b{font-weight:600;letter-spacing:.04em}
+.estrutura{margin-top:clamp(56px,7vw,96px)}
+.estrutura-head{text-align:center;max-width:640px;margin:0 auto 18px}
+.estrutura-head h3{font-size:clamp(22px,2.2vw,28px);margin-bottom:8px}
+.estrutura-head .lead{margin:0}
+.carrossel{position:relative}
+.trilho{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;-webkit-overflow-scrolling:touch;border-radius:var(--raio-g)}
+.trilho::-webkit-scrollbar{display:none}
+.trilho:focus-visible{outline:2px solid var(--ouro);outline-offset:4px}
+.slide{flex:0 0 auto;height:clamp(260px,28vw,380px);margin:0;border-radius:var(--raio-g);overflow:hidden;scroll-snap-align:start;background:var(--papel-2)}
+.slide img{height:100%;width:auto;max-width:none;object-fit:cover}
+.car-controles{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:22px}
+.car-btn{width:46px;height:46px;border-radius:50%;border:1px solid var(--linha);background:var(--papel);display:grid;place-items:center;cursor:pointer;color:var(--tinta);transition:background .2s,border-color .2s,color .2s}
+.car-btn:hover{background:var(--tinta);color:var(--papel);border-color:var(--tinta)}
+.car-btn[disabled]{opacity:.35;cursor:default;background:var(--papel);color:var(--tinta);border-color:var(--linha)}
+.car-pontos{display:flex;gap:8px}
+.car-pontos i{width:7px;height:7px;border-radius:50%;background:var(--linha);transition:background .2s,width .2s}
+.car-pontos i.on{background:var(--ouro);width:22px;border-radius:4px}
+.estrutura-base{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:20px 28px;margin-top:clamp(32px,4vw,48px)}
+.endereco{font-style:normal;text-align:center;margin:0 auto clamp(28px,3.5vw,40px);font-size:14px;color:var(--tinta-2);line-height:1.6}
+.endereco strong{display:block;font-family:var(--serif);font-weight:500;font-size:17px;color:var(--tinta);margin-bottom:4px}
+.endereco span{display:block}
+.endereco a{display:inline-flex;align-items:center;gap:6px;margin-top:10px;font-size:13px;color:var(--ouro-txt);text-underline-offset:4px}
+
+/* ---------- 07 contato ---------- */
+.contato{overflow:hidden}
+.contato::before{content:"";position:absolute;inset:0;background:radial-gradient(50% 60% at 100% 0%,rgba(167,127,31,.16),transparent 70%);pointer-events:none}
+.contato-grid{position:relative;display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(36px,5vw,72px);align-items:start}
+.contato h2{margin-bottom:16px}
+
+.contato-card{background:var(--papel);color:var(--tinta);border-radius:var(--raio-g);padding:clamp(22px,2.6vw,36px);box-shadow:0 40px 80px -40px rgba(0,0,0,.7);scroll-margin-top:calc(var(--header) + 16px)}
+/* ---------- rodapé ---------- */
+.rodape{background:#0F0D0B;color:var(--claro-2);padding:clamp(48px,6vw,72px) 0 24px;font-size:13px}
+.rodape-grid{display:grid;grid-template-columns:1.1fr 1fr 1fr 1fr;gap:32px;padding-bottom:40px;border-bottom:1px solid var(--linha-escura)}
+.rodape .logo img{height:48px;width:auto;margin-bottom:18px}
+.rodape h4{margin:0 0 10px;font-size:12px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--ouro-luz)}
+.rodape p{margin:0 0 6px}
+.rodape a{color:var(--claro);text-underline-offset:4px}
+.rodape .legal{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:13.5px}
+.rodape .legal dt{color:var(--claro)}
+.rodape .legal dd{margin:0}
+.rodape .base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:24px;font-size:12.5px;color:#8C8378}
+
+/* ---------- WhatsApp flutuante ---------- */
+.wpp{position:fixed;right:20px;bottom:20px;z-index:40;display:flex;align-items:center;gap:12px}
+.wpp .balao{background:var(--papel);color:var(--tinta);font-size:13px;line-height:1.4;padding:10px 14px;border-radius:12px;box-shadow:0 12px 30px -12px rgba(0,0,0,.35);max-width:230px;opacity:0;transform:translateX(8px);transition:opacity .25s,transform .25s;pointer-events:none}
+.wpp:hover .balao,.wpp:focus-within .balao{opacity:1;transform:none}
+.wpp a{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#1F8F4E;color:#fff;box-shadow:0 14px 30px -10px rgba(0,0,0,.5);transition:transform .2s}
+.wpp a:hover{transform:scale(1.06)}
+.wpp svg{width:28px;height:28px}
+.wpp.oculto{opacity:0;pointer-events:none;transform:translateY(10px);transition:opacity .25s,transform .25s}
+
+/* ---------- animação de entrada ---------- */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rv{opacity:1;transform:none;transition:none}
+  *{animation:none!important;transition:none!important}
+}
+
+/* ---------- responsivo ---------- */
+@media (max-width:1080px){
+  .topo nav{display:none}
+  .doc{grid-template-columns:1fr}
+  .doc .foto{min-height:0;aspect-ratio:4/4.2}
+}
+@media (max-width:900px){
+  :root{--header:64px}
+  .topo .logo img{height:34px}
+  .hero-grid,.sec-head,.tec-grid,.nutri-grid,.proc-grid,.contato-grid{grid-template-columns:1fr}
+  .hero h1{max-width:none}
+  .hero-foto{justify-self:center;width:min(100%,420px);margin-top:12px}
+  .hero-foto figcaption{left:12px}
+  .tec-foto{min-height:0;aspect-ratio:4/3.4;max-width:560px}
+  .nutri-foto{aspect-ratio:4/4.4;max-width:520px}
+  .rodape-grid{grid-template-columns:1fr 1fr}
+  .resultados-grid{columns:2}
+}
+@media (max-width:760px){
+  .docs{grid-template-columns:1fr}
+  .doc{grid-template-columns:.9fr 1.1fr}
+  .doc .foto{aspect-ratio:auto;min-height:280px}
+  .slide{height:300px}
+}
+@media (max-width:640px){
+  .areas{display:grid;grid-template-columns:1fr 1fr;gap:18px 12px;justify-items:start}
+  .areas a{padding:0;font-size:13px;line-height:1.35}
+  .areas a+a{border-left:0}
+  body{font-size:15px}
+  .grupo{grid-template-columns:1fr;gap:14px}
+  .cta-row .btn,.cta-center .btn,.painel .btn{width:100%}
+  .painel .btn{align-self:stretch}
+  .doc{grid-template-columns:1fr}
+  .doc .foto{aspect-ratio:4/3.6;min-height:0}
+  .rodape-grid{grid-template-columns:1fr}
+  .resultados-grid{columns:1}
+  .wpp{right:14px;bottom:14px}
+  .wpp a{width:54px;height:54px}
+  .wpp .balao{display:none}
+  .contato-card{padding:22px 18px}
+}
+@media (max-width:480px){
+  .topo .btn{padding:9px 14px;font-size:13px}
+  .topo .btn .seta{display:none}
+  .hero-foto figcaption{max-width:210px;bottom:20px}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-seta" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+    <symbol id="i-relogio" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+    <symbol id="i-wpp" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.24 8.24 0 1 1 6.99 3.86Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.29Z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="a-derm" viewBox="0 0 24 24"><path d="M12 3c3.6 0 6 2.8 6 6.6 0 2.4-.9 4.2-1.9 5.6-.8 1.1-1.1 2.1-1.1 3.3V20H9v-1.5c0-1.2-.3-2.2-1.1-3.3C6.9 13.8 6 12 6 9.6 6 5.8 8.4 3 12 3Z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/><path d="M10 10.5c.3.4.8.6 1.3.6M14.6 7.8c.6.4 1 1 1.1 1.7" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></symbol>
+    <symbol id="a-nutri" viewBox="0 0 24 24"><path d="M5 19c0-8 5.5-13 14-14-.4 8.6-5.6 14-14 14Z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/><path d="M5 19c3-4 6-6.5 9.5-8.5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></symbol>
+    <symbol id="a-tec" viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.3"/></symbol>
+    <symbol id="a-esp" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M12 8.5v7M8.5 12h7" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></symbol>
+    <symbol id="i-volta" viewBox="0 0 16 16"><path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+
+<!-- ===================== HEADER ===================== -->
+<header class="topo" id="topo">
+  <div class="wrap">
+    <a class="logo" href="#inicio" aria-label="Clínica Supreme, início"><img src="images/brand/logo-branca.png" alt="Supreme Lifestyle Clinic" width="640" height="314"></a>
+    <nav aria-label="Áreas de atendimento">
+      <ul>
+        <li><a href="#dermatologia">Dermatologia</a></li>
+        <li><a href="#tecnologias">Tecnologias</a></li>
+        <li><a href="#nutrologia">Nutrologia</a></li>
+        <li><a href="#procedimentos">Procedimentos</a></li>
+        <li><a href="#medicos">Médicos</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+    <!-- COPY: CTA Seção 01 -->
+    <a class="btn btn-ouro" href="#contato" data-area="">Solicitar avaliação <span class="seta"><svg><use href="#i-seta"/></svg></span></a>
+  </div>
+</header>
+
+<main>
+
+<!-- ===================== 01 · HERO ===================== -->
+<section class="hero dark" id="inicio" aria-labelledby="h-hero">
+  <div class="wrap hero-grid">
+    <div class="rv">
+      <div class="marca"><img src="images/brand/monograma.png" alt="" width="88" height="104"><span>Clínica Supreme</span></div>
+      <!-- COPY: Seção 01 -->
+      <h1 id="h-hero">Dermatologia, nutrologia e tecnologias com <em>indicação médica individualizada</em></h1>
+      <p class="lead">A Supreme reúne diferentes áreas de atendimento em uma mesma estrutura. Na consulta, o médico entende sua queixa e orienta os tratamentos ou procedimentos que podem ser considerados para o seu caso.</p>
+      <p class="apoio">Você não precisa chegar sabendo qual procedimento ou tecnologia procurar.</p>
+      <div class="cta-row">
+        <a class="btn btn-ouro" href="#contato" data-area="">Solicitar avaliação <span class="seta"><svg><use href="#i-seta"/></svg></span></a>
+        <span class="local"><svg><use href="#i-pin"/></svg>Setor Bueno · Goiânia, GO</span>
+      </div>
+    </div>
+    <figure class="hero-foto rv">
+      <div class="moldura"><img src="images/socios-supreme.webp" alt="Dr. Arthur Rocha e Dra. Maria Lígia Mendonça, sócios da Clínica Supreme" width="1080" height="1620" fetchpriority="high"></div>
+    </figure>
+  </div>
+  <nav class="areas wrap rv" aria-label="Ir para a área de interesse">
+    <a href="#dermatologia"><svg><use href="#a-derm"/></svg>Dermatologia</a>
+    <a href="#nutrologia"><svg><use href="#a-nutri"/></svg>Nutrologia</a>
+    <a href="#tecnologias"><svg><use href="#a-tec"/></svg>Tecnologias</a>
+    <a href="#procedimentos"><svg><use href="#a-esp"/></svg>Atendimentos especializados</a>
+  </nav>
+</section>
+
+<!-- ===================== 02 · DERMATOLOGIA ===================== -->
+<section class="sec derm" id="dermatologia" aria-labelledby="h-derm">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <p class="kicker">Dermatologia</p>
+        <!-- COPY: Seção 02 -->
+        <h2 id="h-derm">Dermatologia clínica e estética para diferentes necessidades da pele e do cabelo</h2>
+      </div>
+      <p class="lead">A Supreme atende desde queixas clínicas até cuidados relacionados ao rejuvenescimento, qualidade da pele e harmonia facial. A indicação considera as características de cada paciente e o que precisa ser tratado.</p>
+    </div>
+
+    <div class="carrossel trat-car rv" aria-roledescription="carrossel" aria-label="Atendimentos em dermatologia">
+      <div class="trilho">
+          <article class="trat" tabindex="0">
+            <img src="images/pele.webp" alt="Rosto com pele iluminada" width="900" height="900" loading="lazy" style="object-position:62% 40%">
+            <div class="trat-txt"><h3>Rejuvenescimento facial</h3><div class="trat-desc"><div><p>Cuidados relacionados à flacidez, perda de contorno, linhas de expressão e outras mudanças percebidas com o tempo.</p><p>Entre as possibilidades está o Natural Lift.</p></div></div></div>
+            <span class="trat-mais" aria-hidden="true">+</span>
+          </article>
+          <article class="trat" tabindex="0">
+            <img src="images/injetavel.webp" alt="Preparo de aplicação injetável" width="800" height="1072" loading="lazy" style="object-position:70% 40%">
+            <div class="trat-txt"><h3>Natural Lift</h3><div class="trat-desc"><div><p>Combinação de recursos como preenchedores e toxina botulínica, definida após avaliação médica, com foco no equilíbrio dos traços faciais e na naturalidade.</p></div></div></div>
+            <span class="trat-mais" aria-hidden="true">+</span>
+          </article>
+          <article class="trat" tabindex="0">
+            <img src="images/manchas-cicatrizes.webp" alt="Profissional realizando procedimento facial na Supreme" width="810" height="1215" loading="lazy" style="object-position:50% 35%">
+            <div class="trat-txt"><h3>Manchas, textura e cicatrizes</h3><div class="trat-desc"><div><p>Atendimento para melasma, acne, rosácea, cicatrizes, poros dilatados e alterações na textura e qualidade da pele.</p></div></div></div>
+            <span class="trat-mais" aria-hidden="true">+</span>
+          </article>
+          <article class="trat" tabindex="0">
+            <img src="images/consultorio.webp" alt="Consultório da Supreme" width="1400" height="935" loading="lazy" style="object-position:30% 50%">
+            <div class="trat-txt"><h3>Dermatologia clínica</h3><div class="trat-desc"><div><p>Acompanhamento de acne, melasma, rosácea, hiperidrose, dermatites e avaliação de alterações relacionadas ao câncer de pele.</p></div></div></div>
+            <span class="trat-mais" aria-hidden="true">+</span>
+          </article>
+          <article class="trat" tabindex="0">
+            <img src="images/capilar.webp" alt="Tratamento capilar" width="900" height="600" loading="lazy" style="object-position:40% 50%">
+            <div class="trat-txt"><h3>Cabelos e couro cabeludo</h3><div class="trat-desc"><div><p>Investigação de queda de cabelo, alopecia e outras queixas capilares.</p></div></div></div>
+            <span class="trat-mais" aria-hidden="true">+</span>
+          </article>
+          <article class="trat" tabindex="0">
+            <img src="images/corporal.webp" alt="Preparo de tecnologia corporal" width="700" height="1439" loading="lazy" style="object-position:50% 55%">
+            <div class="trat-txt"><h3>Cuidados dermatológicos corporais</h3><div class="trat-desc"><div><p>Tratamentos relacionados à pele, flacidez e outras alterações corporais que precisam de avaliação dermatológica.</p></div></div></div>
+            <span class="trat-mais" aria-hidden="true">+</span>
+          </article>
+      </div>
+      <div class="car-controles">
+        <button type="button" class="car-btn car-ant" aria-label="Anterior"><svg width="16" height="16"><use href="#i-volta"/></svg></button>
+        <div class="car-pontos" aria-hidden="true"></div>
+        <button type="button" class="car-btn car-prox" aria-label="Próximo"><svg width="16" height="16" style="transform:scaleX(-1)"><use href="#i-volta"/></svg></button>
+      </div>
+    </div>
+
+    <div class="cta-center rv">
+      <a class="btn btn-ouro" href="#contato" data-area="derm">Solicitar avaliação dermatológica <span class="seta"><svg><use href="#i-seta"/></svg></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 03 · TECNOLOGIAS ===================== -->
+<section class="sec tec dark" id="tecnologias" aria-labelledby="h-tec">
+  <div class="wrap tec-grid">
+    <div class="rv">
+      <p class="kicker">Tecnologias</p>
+      <!-- COPY: Seção 03 -->
+      <h2 id="h-tec">Diferentes recursos permitem tratar necessidades diferentes</h2>
+      <p class="lead" style="margin-top:22px">A Supreme dispõe de tecnologias que podem fazer parte dos cuidados com firmeza, rejuvenescimento, qualidade da pele, contorno corporal e depilação. A escolha é feita depois da consulta, de acordo com a indicação médica.</p>
+      <div class="tec-grupos">
+        <div class="grupo"><h3>Face e pele</h3>
+          <p>Oligio X · Fotona 5D · Fotona StarWalker · Liftera · Coolfase · Mesoject · MMP · Sofwave · Laser CO₂ Fracionado · SylfirmX · Elleva Max · Xerf</p></div>
+        <div class="grupo"><h3>Corpo</h3>
+          <p>Lipo AI · Scizer · AlmaPrime · Onda · Cooltech · Legacy · Endolaser · BodyShape · Elleva Max · Xerf</p></div>
+        <div class="grupo"><h3>Depilação</h3>
+          <p>Ácrus</p></div>
+      </div>
+      <div class="cta-row">
+        <a class="btn btn-ouro" href="#contato" data-area="tec">Solicitar avaliação <span class="seta"><svg><use href="#i-seta"/></svg></span></a>
+      </div>
+    </div>
+    <figure class="tec-foto rv"><img src="images/oligio.webp" alt="Atendimento com tecnologia Oligio X" width="700" height="1239" loading="lazy"></figure>
+  </div>
+</section>
+
+<!-- ===================== 04 · NUTROLOGIA ===================== -->
+<section class="sec nutri" id="nutrologia" aria-labelledby="h-nutri">
+  <div class="wrap nutri-grid">
+    <figure class="nutri-foto rv" style="margin:0">
+      <img src="images/arthur-recepcao.webp" alt="Dr. Arthur Rocha na recepção da Supreme" width="800" height="1102" loading="lazy">
+    </figure>
+    <div class="rv">
+      <p class="kicker">Nutrologia</p>
+      <!-- COPY: Seção 04 -->
+      <h2 id="h-nutri">Nutrologia para acompanhar peso, metabolismo e saúde ao longo do tempo</h2>
+      <p class="lead">Na consulta, o médico avalia fatores relacionados ao metabolismo, peso, composição corporal e rotina antes de definir o acompanhamento.</p>
+      <div class="acordeao">
+        <details><summary>Saúde metabólica</summary><p>Avaliação de fatores relacionados ao metabolismo e à composição corporal.</p></details>
+        <details><summary>Emagrecimento com acompanhamento médico</summary><p>Conduta definida após consulta, considerando o quadro clínico e as necessidades identificadas.</p></details>
+        <details><summary>Acompanhamento nutricional</summary><p>Orientação relacionada à alimentação quando indicada dentro do plano de cuidado.</p></details>
+        <details><summary>Menopausa e andropausa</summary><p>Avaliação de queixas e mudanças percebidas nessas fases da vida.</p></details>
+        <details><summary>Reposição hormonal</summary><p>A possibilidade de reposição hormonal depende de avaliação médica individual, exames e indicação para cada paciente.</p></details>
+        <details><summary>Performance física e esportiva</summary><p>Acompanhamento relacionado à composição corporal, prática física e objetivos de desempenho. Quando houver indicação, a nutrologia pode ser integrada a outros cuidados realizados na Supreme.</p></details>
+      </div>
+      <a class="btn btn-ouro" href="#contato" data-area="nutri">Solicitar avaliação em nutrologia <span class="seta"><svg><use href="#i-seta"/></svg></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 05 · PROCEDIMENTOS E SUPREME DAY ===================== -->
+<section class="sec proc" id="procedimentos" aria-labelledby="h-proc">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <p class="kicker">Procedimentos e Supreme Day</p>
+        <!-- COPY: Seção 05 -->
+        <h2 id="h-proc">A Supreme também realiza procedimentos cirúrgicos e atendimentos planejados em conjunto</h2>
+      </div>
+    </div>
+    <div class="proc-grid">
+      <article class="painel painel-cir rv">
+        <div class="foto"><img src="images/cirurgia.webp" alt="Equipe médica em procedimento no centro cirúrgico" width="900" height="1178" loading="lazy"></div>
+        <div class="corpo">
+          <h3>Procedimentos cirúrgicos</h3>
+          <ul class="chips"><li>Blefaroplastia</li><li>Lipo AI de papada</li><li>Lipo AI corporal</li><li>Transplante capilar</li><li>Ninfoplastia</li></ul>
+          <p class="nota">A indicação e as condições para realização são definidas pelo médico responsável.</p>
+        </div>
+      </article>
+      <article class="painel painel-care rv">
+        <div class="foto"><img src="images/supreme-care.webp" alt="Paciente em momento de descanso" width="900" height="1350" loading="lazy"></div>
+        <div class="corpo">
+          <h3>Supreme Day</h3>
+          <p>Quando mais de um procedimento é indicado, o Supreme Day permite organizar diferentes etapas do atendimento em um mesmo dia.</p>
+          <p class="nota">A combinação depende do que pode ser realizado com segurança para cada paciente. A sedação pode ser considerada quando houver indicação médica.</p>
+        </div>
+      </article>
+    </div>
+    <div class="cta-center rv">
+      <a class="btn btn-ouro" href="#contato" data-area="">Conversar com a equipe Supreme <span class="seta"><svg><use href="#i-seta"/></svg></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 06 · MÉDICOS E ESTRUTURA ===================== -->
+<section class="sec medicos" id="medicos" aria-labelledby="h-med">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <p class="kicker">Médicos e estrutura</p>
+        <!-- COPY: Seção 06 -->
+        <h2 id="h-med">Dra. Maria Lígia Mendonça e Dr. Arthur Rocha estão à frente da Supreme</h2>
+      </div>
+      <p class="lead">A clínica foi fundada pelos dois médicos e reúne diferentes áreas de atendimento em sua estrutura no Setor Bueno, em Goiânia.</p>
+    </div>
+
+    <div class="docs">
+      <article class="doc rv">
+        <div class="foto"><img src="images/maria-ligia.webp" alt="Dra. Maria Lígia Mendonça" width="760" height="1140" loading="lazy"></div>
+        <div class="info">
+          <span class="area">Dermatologia</span>
+          <h3>Dra. Maria Lígia Mendonça</h3>
+          <p>Atendimento em dermatologia na Supreme.</p>
+          <p>CRM-GO 14358 · RQE 8544</p>
+        </div>
+      </article>
+      <article class="doc rv">
+        <div class="foto"><img src="images/arthur-rocha.webp" alt="Dr. Arthur Rocha" width="760" height="995" loading="lazy"></div>
+        <div class="info">
+          <span class="area">Nutrologia</span>
+          <h3>Dr. Arthur Rocha</h3>
+          <p>Atendimento em nutrologia na Supreme.</p>
+          <p>Responsável técnico · CRM-GO 13053 · RQE 14529</p>
+        </div>
+      </article>
+    </div>
+
+    <div class="estrutura">
+      <div class="estrutura-head rv">
+        <h3>A Supreme em Goiânia</h3>
+        <p class="lead">A clínica está no Edifício New Times Square, no Setor Bueno.</p>
+      </div>
+
+      <address class="endereco rv">
+          <strong>Ed. New Times Square</strong>
+          <span>Av. T-10 esq. Rua T-27 · Sala 1810</span>
+          <span>Setor Bueno · Goiânia, GO</span>
+          <a href="https://www.google.com/maps/search/?api=1&query=Ed.+New+Times+Square+Av.+T-10+Setor+Bueno+Goi%C3%A2nia" target="_blank" rel="noopener"><svg width="16" height="16"><use href="#i-pin"/></svg>Abrir no mapa</a>
+        </address>
+
+      <div class="carrossel rv" aria-roledescription="carrossel" aria-label="Fotos da clínica">
+        <div class="trilho" tabindex="0">
+          <figure class="slide"><img src="images/recepcao.webp" alt="Recepção da Supreme com o monograma da marca" width="1600" height="1068" loading="lazy"></figure>
+          <figure class="slide"><img src="images/predio.webp" alt="Edifício New Times Square" width="700" height="965" loading="lazy"></figure>
+          <figure class="slide"><img src="images/consultorio.webp" alt="Consultório com vista para a cidade" width="1400" height="935" loading="lazy"></figure>
+          <figure class="slide"><img src="images/sala-tecnologia.webp" alt="Sala de tecnologias da Supreme" width="800" height="1540" loading="lazy" style="object-position:50% 40%"></figure>
+          <figure class="slide"><img src="images/poltronas.webp" alt="Sala com poltronas de atendimento" width="1200" height="801" loading="lazy"></figure>
+          <figure class="slide"><img src="images/quadros.webp" alt="Detalhe da decoração da clínica" width="1200" height="801" loading="lazy"></figure>
+          <figure class="slide"><img src="images/detalhe-decor.webp" alt="Detalhe da decoração com peças douradas" width="800" height="1199" loading="lazy"></figure>
+          <figure class="slide"><img src="images/vela.webp" alt="Ambiente com iluminação suave" width="1000" height="668" loading="lazy"></figure>
+        </div>
+        <div class="car-controles">
+          <button type="button" class="car-btn car-ant" aria-label="Foto anterior"><svg width="16" height="16"><use href="#i-volta"/></svg></button>
+          <div class="car-pontos" aria-hidden="true"></div>
+          <button type="button" class="car-btn car-prox" aria-label="Próxima foto"><svg width="16" height="16" style="transform:scaleX(-1)"><use href="#i-volta"/></svg></button>
+        </div>
+      </div>
+
+      <div class="cta-center rv">
+        <a class="btn btn-ouro" href="#contato" data-area="">Solicitar avaliação <span class="seta"><svg><use href="#i-seta"/></svg></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 07 · RESULTADOS CLÍNICOS ===================== -->
+<section class="sec resultados" id="resultados" aria-labelledby="h-resultados">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <p class="kicker">Antes e depois</p>
+        <h2 id="h-resultados">Registros de resultados individuais</h2>
+      </div>
+      <p class="lead">Imagens de diferentes atendimentos disponibilizadas pela clínica. A indicação e a evolução dependem da avaliação e das características de cada paciente.</p>
+    </div>
+    <div class="resultados-grid">
+      <figure class="resultado rv"><img src="images/resultados/antes-depois-regiao-labial.webp" width="726" height="1280" alt="Comparação antes e depois de atendimento labial" loading="lazy"><figcaption>Região labial</figcaption></figure>
+      <figure class="resultado rv"><img src="images/resultados/antes-depois-papada.webp" width="1200" height="860" alt="Comparação antes e depois da região da papada" loading="lazy"><figcaption>Região da papada</figcaption></figure>
+      <figure class="resultado rv"><img src="images/resultados/antes-depois-abdomen.webp" width="1200" height="686" alt="Comparação antes e depois da região abdominal" loading="lazy"><figcaption>Região abdominal</figcaption></figure>
+      <figure class="resultado rv"><img src="images/resultados/antes-depois-celulite.webp" width="1200" height="600" alt="Comparação antes e depois de aspecto da pele nas pernas" loading="lazy"><figcaption>Aspecto da pele nas pernas</figcaption></figure>
+      <figure class="resultado rv"><img src="images/resultados/antes-depois-gluteos.webp" width="1200" height="936" alt="Comparação antes e depois da região dos glúteos" loading="lazy"><figcaption>Região dos glúteos</figcaption></figure>
+      <figure class="resultado rv"><img src="images/resultados/antes-depois-contorno-costas.webp" width="1077" height="375" alt="Comparação antes e depois de contorno das costas" loading="lazy"><figcaption>Contorno das costas</figcaption></figure>
+    </div>
+    <p class="resultados-nota rv">Os registros não representam garantia de resultado. A indicação, as limitações, os fatores que influenciam a evolução e as possíveis complicações devem ser discutidos em consulta.</p>
+  </div>
+</section>
+
+<!-- ===================== 08 · FALE COM A SUPREME ===================== -->
+<section class="sec contato dark" id="contato" aria-labelledby="h-contato">
+  <div class="wrap contato-grid">
+    <div class="rv">
+      <p class="kicker">Fale com a Supreme</p>
+      <h2 id="h-contato">Converse com a equipe Supreme</h2>
+      <p class="lead">Conte à equipe o que você procura para receber orientação sobre o agendamento de uma avaliação.</p>
+    </div>
+    <div class="contato-card rv contato-direto">
+      <h3>Agende sua avaliação</h3>
+      <p>O contato é feito diretamente pelo WhatsApp da clínica. Nenhum dado é registrado nesta página.</p>
+      <a class="btn btn-ouro" href="https://wa.me/5562991789330" target="_blank" rel="noopener noreferrer">Conversar pelo WhatsApp <span class="seta"><svg><use href="#i-seta"/></svg></span></a>
+      <p>Se preferir, ligue para <a href="tel:+5562991789330">(62) 9 9178-9330</a>.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===================== RODAPÉ ===================== -->
+<footer class="rodape">
+  <div class="wrap">
+    <div class="rodape-grid">
+      <div>
+        <a class="logo" href="#inicio"><img src="images/brand/logo-dourada.png" alt="Supreme Lifestyle Clinic" width="640" height="317" loading="lazy"></a>
+      </div>
+      <div>
+        <h4>Clínica Supreme</h4>
+        <p>Ed. New Times Square</p>
+        <p>Av. T-10 esq. Rua T-27 · Sala 1810</p>
+        <p>Setor Bueno · Goiânia, GO</p>
+      </div>
+      <div>
+        <h4>WhatsApp</h4>
+        <p><a href="tel:+5562991789330">(62) 9 9178-9330</a></p>
+        <h4 style="margin-top:22px">Horários</h4>
+        <p>08h00 às 18h00</p>
+      </div>
+      <div>
+        <dl class="legal">
+          <dt>Responsável técnico</dt><dd>Dr. Arthur Rocha</dd>
+          <dt>CRM-GO / RQE</dt><dd>13053 / 14529</dd>
+          <dt>CNPJ</dt><dd>29.196.604/0001-37</dd>
+        </dl>
+      </div>
+    </div>
+    <div class="base">
+      <span>© <span id="ano">2026</span> Clínica Supreme</span>
+      <span>Desenvolvido por <a href="https://3ads.com.br/" target="_blank" rel="noopener noreferrer">3ADS</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- Contato direto com a clínica -->
+<div class="wpp" id="wpp">
+  <span class="balao" id="wpp-txt">Fale diretamente com a equipe Supreme.</span>
+  <a href="https://wa.me/5562991789330" target="_blank" rel="noopener noreferrer" aria-label="Falar com a Supreme pelo WhatsApp" aria-describedby="wpp-txt"><svg><use href="#i-wpp"/></svg></a>
+</div>
+
+<script>
+(() => {
+  const wpp = document.querySelector('#wpp');
+  new IntersectionObserver(([entry]) => wpp.classList.toggle('oculto', entry.isIntersecting), {threshold:.15}).observe(document.querySelector('#contato'));
+
+  // entrada suave
+  const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } }), {rootMargin:'0px 0px -8% 0px'});
+  document.querySelectorAll('.rv').forEach(el => io.observe(el));
+
+  // carrosséis (dermatologia e estrutura)
+  document.querySelectorAll('.carrossel').forEach(car => {
+    const tr = car.querySelector('.trilho'), pts = car.querySelector('.car-pontos'), ant = car.querySelector('.car-ant'), prox = car.querySelector('.car-prox');
+    const slides = [...tr.children];
+    pts.innerHTML = slides.map(() => '<i></i>').join('');
+    const pos = sl => sl.offsetLeft - tr.offsetLeft;
+    function atualiza(){
+      const max = tr.scrollWidth - tr.clientWidth;
+      ant.disabled = tr.scrollLeft <= 4; prox.disabled = tr.scrollLeft >= max - 4;
+      car.querySelector('.car-controles').hidden = max <= 4;
+      let idx = 0, menor = Infinity;
+      slides.forEach((sl,i) => { const d = Math.abs(pos(sl) - tr.scrollLeft); if (d < menor) { menor = d; idx = i; } });
+      if (tr.scrollLeft >= max - 4) idx = slides.length - 1;
+      [...pts.children].forEach((p,i) => p.classList.toggle('on', i === idx));
+    }
+    const vai = dir => {
+      const x = tr.scrollLeft;
+      const alvo = dir > 0 ? slides.find(sl => pos(sl) > x + 8) : [...slides].reverse().find(sl => pos(sl) < x - 8);
+      tr.scrollTo({left: alvo ? pos(alvo) : (dir > 0 ? tr.scrollWidth : 0)});
+    };
+    ant.addEventListener('click', () => vai(-1)); prox.addEventListener('click', () => vai(1));
+    tr.addEventListener('keydown', e => { if (e.target !== tr) return; if (e.key === 'ArrowRight') { e.preventDefault(); vai(1); } if (e.key === 'ArrowLeft') { e.preventDefault(); vai(-1); } });
+    tr.addEventListener('scroll', () => requestAnimationFrame(atualiza), {passive:true});
+    addEventListener('resize', atualiza); tr.querySelectorAll('img').forEach(i => i.addEventListener('load', atualiza));
+    atualiza();
+  });
+
+  // cards de tratamento: toque/Enter abre a descrição
+  document.querySelectorAll('.trat').forEach(t => {
+    const alterna = () => { const abrir = !t.classList.contains('aberto'); document.querySelectorAll('.trat.aberto').forEach(o => o.classList.remove('aberto')); t.classList.toggle('aberto', abrir); };
+    t.addEventListener('click', alterna);
+    t.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); alterna(); } });
+  });
+
+  document.querySelector('#ano').textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
